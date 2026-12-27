@@ -1,4124 +1,4901 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
      viewBox="0 0 845 235">
+
   <defs>
+
     <linearGradient id="background">
       <stop offset="0%" stop-color="#0D0E10"/>
       <stop offset="100%" stop-color="#21190D"/>
     </linearGradient>
 
     <linearGradient id="scanner">
-      <stop offset="0%" stop-color="#FFAA00" stop-opacity="0"/>
-      <stop offset="90%" stop-color="#FFCA48" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#FFF5D1" stop-opacity="1"/>
+
+      <stop offset="0%"
+            stop-color="#FFAA00"
+            stop-opacity="0"/>
+
+      <stop offset="90%"
+            stop-color="#FFCA48"
+            stop-opacity="0.20"/>
+
+      <stop offset="100%"
+            stop-color="#FFF5D1"
+            stop-opacity="1"/>
+
     </linearGradient>
 
     <clipPath id="gridClip">
       <rect x="25" y="76"
             width="795" height="105"/>
     </clipPath>
+
   </defs>
 
-  <rect x="1" y="1" width="843" height="233"
+  <rect x="1" y="1"
+        width="843" height="233"
         rx="12" fill="url(#background)"
         stroke="#57432C"/>
 
-  <circle cx="29" cy="29" r="4" fill="#FFCA48"/>
+  <circle cx="29" cy="29" r="4"
+          fill="#FFCA48"/>
 
-  <text x="44" y="34" fill="#FFCA48"
-        font-size="13" font-family="monospace">
+  <text x="44" y="34"
+        fill="#FFCA48"
+        font-size="13"
+        font-family="monospace">
     CONTRIBUTIONS
   </text>
 
   <text x="820" y="34"
         text-anchor="end"
-        fill="#C4B39F" font-size="12"
+        fill="#C4B39F"
+        font-size="12"
         font-family="monospace">
     Hudsonsoouza
   </text>
 
+
         <rect x="25" y="76"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="25" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="25" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="25" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="25" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Jan</text>
+                  font-family="monospace">
+              Jan
+            </text>
             
         <rect x="25" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="25" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="25" y="166"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="0.000s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="40" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.095s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="55" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.190s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="70" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.285s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="85" y="166"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="0.380s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="100" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Feb</text>
+                  font-family="monospace">
+              Feb
+            </text>
             
         <rect x="100" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="100" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="100" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="100" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="100" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="100" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="100" y="166"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="0.475s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="115" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.571s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="130" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.666s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="145" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.761s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="160" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Mar</text>
+                  font-family="monospace">
+              Mar
+            </text>
             
         <rect x="160" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="160" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="160" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="160" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="160" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="160" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="160" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.856s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="76"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="175" y="166"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="0.951s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="106"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="121"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="136"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="190" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.046s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="205" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.141s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="220" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="220" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="220" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="220" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Apr</text>
+                  font-family="monospace">
+              Apr
+            </text>
             
         <rect x="220" y="121"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="220" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="220" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="220" y="166"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="1.236s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="76"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="91"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="106"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="235" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.331s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="76"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="91"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="250" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.426s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="121"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="136"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="265" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.522s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="280" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="280" y="91"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="280" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="280" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="280" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="280" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">May</text>
+                  font-family="monospace">
+              May
+            </text>
             
         <rect x="280" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="280" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.617s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="76"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="295" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.712s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="136"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="310" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.807s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="325" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.902s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="136"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="340" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="1.997s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="355" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="355" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Jun</text>
+                  font-family="monospace">
+              Jun
+            </text>
             
         <rect x="355" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="355" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="355" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="355" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="355" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="355" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.092s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="370" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.187s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="91"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="385" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.282s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="400" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.377s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="415" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="415" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="415" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="415" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Jul</text>
+                  font-family="monospace">
+              Jul
+            </text>
             
         <rect x="415" y="121"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="415" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="415" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="415" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.472s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="106"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="136"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="430" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.568s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="76"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="106"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="121"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="445" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.663s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="460" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.758s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="475" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="475" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="475" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="475" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="475" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="475" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="475" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Aug</text>
+                  font-family="monospace">
+              Aug
+            </text>
             
         <rect x="475" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.853s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="490" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="2.948s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="505" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.043s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="91"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="520" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.138s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="76"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="535" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.233s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="550" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="550" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="550" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Sep</text>
+                  font-family="monospace">
+              Sep
+            </text>
             
         <rect x="550" y="106"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="550" y="121"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="550" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="550" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="550" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.328s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="136"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="565" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.423s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="76"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="91"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="106"
               width="12" height="12"
               rx="2" fill="#FFCA48">
+
           <animate attributeName="fill"
             values="#FFCA48;#FFF5D1;#FFCA48;#FFCA48"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="151"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="580" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.518s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="595" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.614s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="610" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="610" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="610" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="610" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="610" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Oct</text>
+                  font-family="monospace">
+              Oct
+            </text>
             
         <rect x="610" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="610" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="610" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.709s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="625" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.804s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="121"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="640" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.899s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="655" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="3.994s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="670" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.089s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="685" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Nov</text>
+                  font-family="monospace">
+              Nov
+            </text>
             
         <rect x="685" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="685" y="91"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="685" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="685" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="685" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="685" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="685" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.184s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="700" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.279s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="136"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="715" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.374s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="106"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="151"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="730" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.469s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="745" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="745" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
             <text x="745" y="64"
                   font-size="10"
                   fill="#A49A8C"
-                  font-family="monospace">Dec</text>
+                  font-family="monospace">
+              Dec
+            </text>
             
         <rect x="745" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="745" y="121"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="745" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="745" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="745" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.565s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="76"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="106"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="121"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="760" y="166"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.660s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="91"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="106"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="121"
               width="12" height="12"
               rx="2" fill="#A56812">
+
           <animate attributeName="fill"
             values="#A56812;#FFBC45;#A56812;#A56812"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="136"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="151"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="775" y="166"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.755s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="76"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="91"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="106"
               width="12" height="12"
               rx="2" fill="#62400B">
+
           <animate attributeName="fill"
             values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="121"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="136"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="151"
               width="12" height="12"
               rx="2" fill="#242422">
+
           <animate attributeName="fill"
             values="#242422;#3B3223;#242422;#242422"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="790" y="166"
               width="12" height="12"
               rx="2" fill="#E39A20">
+
           <animate attributeName="fill"
             values="#E39A20;#FFDA73;#E39A20;#E39A20"
             keyTimes="0;0.03;0.15;1"
             begin="4.850s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
         <rect x="805" y="76"
               width="12" height="12"
-              rx="2" fill="#242422">
+              rx="2" fill="#62400B">
+
           <animate attributeName="fill"
-            values="#242422;#3B3223;#242422;#242422"
+            values="#62400B;#D5972C;#62400B;#62400B"
             keyTimes="0;0.03;0.15;1"
             begin="4.945s"
             dur="5.6s"
             repeatCount="indefinite"/>
+
         </rect>
         
   <g clip-path="url(#gridClip)">
-    <g>
-      <rect x="0" y="76" width="110"
-            height="105" fill="url(#scanner)"/>
 
-      <rect x="108" y="76" width="2"
-            height="105" fill="#FFF5D1"/>
+    <g>
+
+      <rect x="0" y="76"
+            width="110" height="105"
+            fill="url(#scanner)"/>
+
+      <rect x="108" y="76"
+            width="2" height="105"
+            fill="#FFF5D1"/>
 
       <animateTransform
         attributeName="transform"
@@ -4127,12 +4904,18 @@
         keyTimes="0;0.9;1"
         dur="5.6s"
         repeatCount="indefinite"/>
+
     </g>
+
   </g>
 
-  <text x="25" y="209" font-size="11"
-        font-family="monospace" fill="#B6A38A">
-    433 contributions
+  <text x="25" y="209"
+        font-size="11"
+        font-family="monospace"
+        fill="#B6A38A">
+
+    435 contributions
+
   </text>
 
   <text x="820" y="209"
@@ -4140,10 +4923,14 @@
         font-size="11"
         font-family="monospace"
         fill="#FFCA48">
+
     SCANNING
+
     <animate attributeName="opacity"
-      values="1;0.4;1"
-      dur="2s"
-      repeatCount="indefinite"/>
+             values="1;0.4;1"
+             dur="2s"
+             repeatCount="indefinite"/>
+
   </text>
+
 </svg>
