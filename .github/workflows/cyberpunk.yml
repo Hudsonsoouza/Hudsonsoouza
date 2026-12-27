@@ -1,4 +1,4 @@
-name: Cyberpunk Gold Contributions
+name: Cyberpunk Gold Profile
 
 on:
   schedule:
@@ -20,10 +20,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Generate Cyberpunk SVG
+      - name: Generate Cyberpunk Profile
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
+
         run: |
           mkdir -p assets
 
@@ -37,6 +38,269 @@ jobs:
 
           user = os.environ["GITHUB_USER"]
           token = os.environ["GITHUB_TOKEN"]
+
+          colors = [
+              "#242422",
+              "#62400B",
+              "#A56812",
+              "#E39A20",
+              "#FFCA48"
+          ]
+
+          glow = [
+              "#3B3223",
+              "#D5972C",
+              "#FFBC45",
+              "#FFDA73",
+              "#FFF5D1"
+          ]
+
+          # ========================================
+          # EFFECT 1 - ANIMATED CODE PROFILE
+          # ========================================
+
+          duration = 12
+          speed = 0.035
+          start = 0.15
+
+          lines = [
+              [
+                  ("const ", "#F5AB45"),
+                  ("developer", "#F0DDAC"),
+                  (" = {", "#D5D5D5")
+              ],
+              [
+                  ('  name: ', "#D5D5D5"),
+                  ('"Hudson Souza"', "#FFCA48"),
+                  (",", "#D5D5D5")
+              ],
+              [
+                  ('  alias: ', "#D5D5D5"),
+                  ('"Own3d"', "#FFCA48"),
+                  (",", "#D5D5D5")
+              ],
+              [
+                  ('  focus: [', "#D5D5D5"),
+                  ('"Front-end", "UX/UI"', "#FFCA48"),
+                  ("],", "#D5D5D5")
+              ],
+              [
+                  ('  status: ', "#D5D5D5"),
+                  ('"Building digital experiences"', "#FFCA48")
+              ],
+              [
+                  ("};", "#D5D5D5")
+              ],
+              [
+                  ("console", "#F0DDAC"),
+                  (".log", "#F5AB45"),
+                  ("(developer);", "#D5D5D5")
+              ]
+          ]
+
+          clips = []
+          code = []
+
+          for i, parts in enumerate(lines):
+
+              line = "".join(text for text, color in parts)
+              length = len(line)
+              y = 174 + i * 24
+
+              if i == len(lines) - 1:
+                  y += 24
+
+              times = [0]
+              widths = [0]
+
+              for char in range(1, length + 1):
+                  times.append(
+                      (start + (char - 1) * speed) / duration
+                  )
+                  widths.append(char * 9)
+
+              times.append(
+                  (start + length * speed) / duration
+              )
+              widths.append(length * 9 + 16)
+
+              times.append(1)
+              widths.append(length * 9 + 16)
+
+              values = ";".join(str(w) for w in widths)
+              key_times = ";".join(f"{t:.6f}" for t in times)
+
+              clips.append(f'''
+              <clipPath id="line{i}">
+                <rect x="72" y="0" width="750" height="410">
+                  <animate
+                    attributeName="width"
+                    values="{values}"
+                    keyTimes="{key_times}"
+                    calcMode="discrete"
+                    dur="{duration}s"
+                    repeatCount="indefinite"/>
+                </rect>
+              </clipPath>
+              ''')
+
+              spans = "".join(
+                  f'<tspan fill="{color}">{escape(text)}</tspan>'
+                  for text, color in parts
+              )
+
+              code.append(f'''
+              <text x="72" y="{y}"
+                    xml:space="preserve"
+                    textLength="{length * 9}"
+                    lengthAdjust="spacingAndGlyphs"
+                    clip-path="url(#line{i})">
+                {spans}
+              </text>
+              ''')
+
+              if i == len(lines) - 1:
+                  cursor_x = 72 + length * 9 + 3
+
+                  code.append(f'''
+                  <g clip-path="url(#line{i})">
+                    <rect x="{cursor_x}" y="{y-14}"
+                          width="8" height="17"
+                          fill="#FFCA48">
+                      <animate
+                        attributeName="opacity"
+                        values="1;0;1"
+                        dur="1s"
+                        repeatCount="indefinite"/>
+                    </rect>
+                  </g>
+                  ''')
+
+              start += length * speed + 0.12
+
+          profile = f'''
+          <svg xmlns="http://www.w3.org/2000/svg"
+               viewBox="0 0 850 410">
+
+            <title>Hudson Souza - Cyberpunk Developer</title>
+
+            <defs>
+              <linearGradient id="profileBg"
+                              x1="0" y1="0" x2="1" y2="1">
+
+                <stop offset="0%" stop-color="#0D0E10"/>
+                <stop offset="100%" stop-color="#241B0D"/>
+              </linearGradient>
+
+              {"".join(clips)}
+
+            </defs>
+
+            <rect x="1" y="1" width="848" height="408"
+                  rx="14" fill="url(#profileBg)"
+                  stroke="#62400B"/>
+
+            <rect x="2" y="2" width="846" height="38"
+                  rx="12" fill="#171612"/>
+
+            <circle cx="22" cy="21" r="5"
+                    fill="#886020"/>
+
+            <circle cx="39" cy="21" r="5"
+                    fill="#D09630"/>
+
+            <circle cx="56" cy="21" r="5"
+                    fill="#FFCA48"/>
+
+            <text x="425" y="25"
+                  text-anchor="middle"
+                  font-family="monospace"
+                  font-size="12"
+                  fill="#B6A38A">profile.ts</text>
+
+            <text x="825" y="25"
+                  text-anchor="end"
+                  font-family="monospace"
+                  font-size="12"
+                  fill="#FFCA48">TypeScript</text>
+
+            <circle cx="32" cy="65" r="4" fill="#FFCA48"/>
+
+            <text x="45" y="70"
+                  font-family="monospace"
+                  font-size="13"
+                  fill="#FFCA48">
+              HUDSON SOUZA / OWN3D 私
+            </text>
+
+            <text x="28" y="119"
+                  font-family="Arial, sans-serif"
+                  font-size="44"
+                  font-weight="bold"
+                  fill="#F2EEE5">
+              Code. Design.
+              <tspan fill="#FFCA48">Create.</tspan>
+            </text>
+
+            <rect x="28" y="145" width="794"
+                  height="214" rx="6" fill="#101113"/>
+
+            <rect x="28" y="145" width="3"
+                  height="214" fill="#FFCA48"/>
+
+            <g font-family="monospace"
+               font-size="13" fill="#69665D">
+
+              <text x="43" y="174">01</text>
+              <text x="43" y="198">02</text>
+              <text x="43" y="222">03</text>
+              <text x="43" y="246">04</text>
+              <text x="43" y="270">05</text>
+              <text x="43" y="294">06</text>
+              <text x="43" y="318">07</text>
+              <text x="43" y="342">08</text>
+
+            </g>
+
+            <g font-family="monospace"
+               font-size="15">
+              {"".join(code)}
+            </g>
+
+            <circle cx="34" cy="384" r="4"
+                    fill="#FFCA48">
+
+              <animate attributeName="opacity"
+                       values="1;0.3;1"
+                       dur="2s"
+                       repeatCount="indefinite"/>
+            </circle>
+
+            <text x="46" y="388"
+                  font-family="monospace"
+                  font-size="11"
+                  fill="#FFCA48">
+              READY TO BUILD
+            </text>
+
+            <text x="822" y="388"
+                  text-anchor="end"
+                  font-family="monospace"
+                  font-size="11"
+                  fill="#B6A38A">
+              DESIGN &amp; DEVELOPMENT
+            </text>
+
+          </svg>
+          '''
+
+          Path("assets/profile.svg").write_text(
+              profile, encoding="utf-8"
+          )
+
+          # ========================================
+          # EFFECT 2 - CONTRIBUTIONS GOLD SCANNER
+          # ========================================
 
           query = """
           query($login: String!) {
@@ -70,13 +334,20 @@ jobs:
               }
           )
 
-          with urllib.request.urlopen(request, timeout=30) as response:
+          with urllib.request.urlopen(
+              request, timeout=30
+          ) as response:
               data = json.load(response)
 
           if data.get("errors"):
               raise RuntimeError(str(data["errors"]))
 
-          calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          calendar = (
+              data["data"]["user"]
+              ["contributionsCollection"]
+              ["contributionCalendar"]
+          )
+
           weeks = calendar["weeks"]
 
           levels = {
@@ -86,22 +357,6 @@ jobs:
               "THIRD_QUARTILE": 3,
               "FOURTH_QUARTILE": 4
           }
-
-          colors = [
-              "#242422",
-              "#62400B",
-              "#A56812",
-              "#E39A20",
-              "#FFCA48"
-          ]
-
-          glow = [
-              "#3B3223",
-              "#D5972C",
-              "#FFBC45",
-              "#FFDA73",
-              "#FFF5D1"
-          ]
 
           step = 15
           size = 12
@@ -114,61 +369,90 @@ jobs:
           svg = [f'''
           <svg xmlns="http://www.w3.org/2000/svg"
                viewBox="0 0 {width} {height}">
+
             <defs>
+
               <linearGradient id="background">
                 <stop offset="0%" stop-color="#0D0E10"/>
                 <stop offset="100%" stop-color="#21190D"/>
               </linearGradient>
 
               <linearGradient id="scanner">
-                <stop offset="0%" stop-color="#FFAA00" stop-opacity="0"/>
-                <stop offset="90%" stop-color="#FFCA48" stop-opacity="0.20"/>
-                <stop offset="100%" stop-color="#FFF5D1" stop-opacity="1"/>
+
+                <stop offset="0%"
+                      stop-color="#FFAA00"
+                      stop-opacity="0"/>
+
+                <stop offset="90%"
+                      stop-color="#FFCA48"
+                      stop-opacity="0.20"/>
+
+                <stop offset="100%"
+                      stop-color="#FFF5D1"
+                      stop-opacity="1"/>
+
               </linearGradient>
 
               <clipPath id="gridClip">
                 <rect x="{left}" y="{top}"
                       width="{grid_width}" height="105"/>
               </clipPath>
+
             </defs>
 
-            <rect x="1" y="1" width="{width-2}" height="{height-2}"
+            <rect x="1" y="1"
+                  width="{width-2}" height="{height-2}"
                   rx="12" fill="url(#background)"
                   stroke="#57432C"/>
 
-            <circle cx="29" cy="29" r="4" fill="#FFCA48"/>
+            <circle cx="29" cy="29" r="4"
+                    fill="#FFCA48"/>
 
-            <text x="44" y="34" fill="#FFCA48"
-                  font-size="13" font-family="monospace">
+            <text x="44" y="34"
+                  fill="#FFCA48"
+                  font-size="13"
+                  font-family="monospace">
               CONTRIBUTIONS
             </text>
 
             <text x="{width-25}" y="34"
                   text-anchor="end"
-                  fill="#C4B39F" font-size="12"
+                  fill="#C4B39F"
+                  font-size="12"
                   font-family="monospace">
               {escape(user)}
             </text>
+
           ''']
 
           shown_months = set()
 
           for col, week in enumerate(weeks):
+
               for day in week["contributionDays"]:
+
                   x = left + col * step
                   y = top + day["weekday"] * step
+
                   level = levels[day["contributionLevel"]]
+
                   day_date = date.fromisoformat(day["date"])
+
                   month = (day_date.year, day_date.month)
 
                   if day_date.day <= 7 and month not in shown_months:
+
                       shown_months.add(month)
+
                       label = day_date.strftime("%b")
+
                       svg.append(f'''
                       <text x="{x}" y="64"
                             font-size="10"
                             fill="#A49A8C"
-                            font-family="monospace">{label}</text>
+                            font-family="monospace">
+                        {label}
+                      </text>
                       ''')
 
                   delay = col * 5.04 / len(weeks)
@@ -177,12 +461,14 @@ jobs:
                   <rect x="{x}" y="{y}"
                         width="{size}" height="{size}"
                         rx="2" fill="{colors[level]}">
+
                     <animate attributeName="fill"
                       values="{colors[level]};{glow[level]};{colors[level]};{colors[level]}"
                       keyTimes="0;0.03;0.15;1"
                       begin="{delay:.3f}s"
                       dur="5.6s"
                       repeatCount="indefinite"/>
+
                   </rect>
                   ''')
 
@@ -191,12 +477,16 @@ jobs:
 
           svg.append(f'''
             <g clip-path="url(#gridClip)">
-              <g>
-                <rect x="0" y="{top}" width="110"
-                      height="105" fill="url(#scanner)"/>
 
-                <rect x="108" y="{top}" width="2"
-                      height="105" fill="#FFF5D1"/>
+              <g>
+
+                <rect x="0" y="{top}"
+                      width="110" height="105"
+                      fill="url(#scanner)"/>
+
+                <rect x="108" y="{top}"
+                      width="2" height="105"
+                      fill="#FFF5D1"/>
 
                 <animateTransform
                   attributeName="transform"
@@ -205,12 +495,18 @@ jobs:
                   keyTimes="0;0.9;1"
                   dur="5.6s"
                   repeatCount="indefinite"/>
+
               </g>
+
             </g>
 
-            <text x="25" y="209" font-size="11"
-                  font-family="monospace" fill="#B6A38A">
+            <text x="25" y="209"
+                  font-size="11"
+                  font-family="monospace"
+                  fill="#B6A38A">
+
               {calendar["totalContributions"]} contributions
+
             </text>
 
             <text x="{width-25}" y="209"
@@ -218,27 +514,35 @@ jobs:
                   font-size="11"
                   font-family="monospace"
                   fill="#FFCA48">
+
               SCANNING
+
               <animate attributeName="opacity"
-                values="1;0.4;1"
-                dur="2s"
-                repeatCount="indefinite"/>
+                       values="1;0.4;1"
+                       dur="2s"
+                       repeatCount="indefinite"/>
+
             </text>
+
           </svg>
           ''')
 
           Path("assets/cyberpunk.svg").write_text(
               "".join(svg), encoding="utf-8"
           )
+
+          print("Both Cyberpunk animations generated successfully.")
+
           PY
 
-      - name: Save animation
+      - name: Save animations
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/cyberpunk.svg
+
+          git add assets/profile.svg assets/cyberpunk.svg
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update Cyberpunk contribution animation"
+            git commit -m "Update Cyberpunk Gold profile animations"
             git push
           fi
