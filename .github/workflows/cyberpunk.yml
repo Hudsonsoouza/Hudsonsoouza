@@ -1,0 +1,244 @@
+name: Cyberpunk Gold Contributions
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyberpunk-contributions
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Generate Cyberpunk SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p assets
+
+          python3 <<'PY'
+          import os
+          import json
+          import urllib.request
+          from pathlib import Path
+          from datetime import date
+          from html import escape
+
+          user = os.environ["GITHUB_USER"]
+          token = os.environ["GITHUB_TOKEN"]
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays {
+                      date
+                      weekday
+                      contributionLevel
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({
+                  "query": query,
+                  "variables": {"login": user}
+              }).encode(),
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "Cyberpunk-Gold"
+              }
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              data = json.load(response)
+
+          if data.get("errors"):
+              raise RuntimeError(str(data["errors"]))
+
+          calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          weeks = calendar["weeks"]
+
+          levels = {
+              "NONE": 0,
+              "FIRST_QUARTILE": 1,
+              "SECOND_QUARTILE": 2,
+              "THIRD_QUARTILE": 3,
+              "FOURTH_QUARTILE": 4
+          }
+
+          colors = [
+              "#242422",
+              "#62400B",
+              "#A56812",
+              "#E39A20",
+              "#FFCA48"
+          ]
+
+          glow = [
+              "#3B3223",
+              "#D5972C",
+              "#FFBC45",
+              "#FFDA73",
+              "#FFF5D1"
+          ]
+
+          step = 15
+          size = 12
+          left = 25
+          top = 76
+          grid_width = len(weeks) * step
+          width = grid_width + 50
+          height = 235
+
+          svg = [f'''
+          <svg xmlns="http://www.w3.org/2000/svg"
+               viewBox="0 0 {width} {height}">
+            <defs>
+              <linearGradient id="background">
+                <stop offset="0%" stop-color="#0D0E10"/>
+                <stop offset="100%" stop-color="#21190D"/>
+              </linearGradient>
+
+              <linearGradient id="scanner">
+                <stop offset="0%" stop-color="#FFAA00" stop-opacity="0"/>
+                <stop offset="90%" stop-color="#FFCA48" stop-opacity="0.20"/>
+                <stop offset="100%" stop-color="#FFF5D1" stop-opacity="1"/>
+              </linearGradient>
+
+              <clipPath id="gridClip">
+                <rect x="{left}" y="{top}"
+                      width="{grid_width}" height="105"/>
+              </clipPath>
+            </defs>
+
+            <rect x="1" y="1" width="{width-2}" height="{height-2}"
+                  rx="12" fill="url(#background)"
+                  stroke="#57432C"/>
+
+            <circle cx="29" cy="29" r="4" fill="#FFCA48"/>
+
+            <text x="44" y="34" fill="#FFCA48"
+                  font-size="13" font-family="monospace">
+              CONTRIBUTIONS
+            </text>
+
+            <text x="{width-25}" y="34"
+                  text-anchor="end"
+                  fill="#C4B39F" font-size="12"
+                  font-family="monospace">
+              {escape(user)}
+            </text>
+          ''']
+
+          shown_months = set()
+
+          for col, week in enumerate(weeks):
+              for day in week["contributionDays"]:
+                  x = left + col * step
+                  y = top + day["weekday"] * step
+                  level = levels[day["contributionLevel"]]
+                  day_date = date.fromisoformat(day["date"])
+                  month = (day_date.year, day_date.month)
+
+                  if day_date.day <= 7 and month not in shown_months:
+                      shown_months.add(month)
+                      label = day_date.strftime("%b")
+                      svg.append(f'''
+                      <text x="{x}" y="64"
+                            font-size="10"
+                            fill="#A49A8C"
+                            font-family="monospace">{label}</text>
+                      ''')
+
+                  delay = col * 5.04 / len(weeks)
+
+                  svg.append(f'''
+                  <rect x="{x}" y="{y}"
+                        width="{size}" height="{size}"
+                        rx="2" fill="{colors[level]}">
+                    <animate attributeName="fill"
+                      values="{colors[level]};{glow[level]};{colors[level]};{colors[level]}"
+                      keyTimes="0;0.03;0.15;1"
+                      begin="{delay:.3f}s"
+                      dur="5.6s"
+                      repeatCount="indefinite"/>
+                  </rect>
+                  ''')
+
+          start = left - 110
+          end = left + grid_width
+
+          svg.append(f'''
+            <g clip-path="url(#gridClip)">
+              <g>
+                <rect x="0" y="{top}" width="110"
+                      height="105" fill="url(#scanner)"/>
+
+                <rect x="108" y="{top}" width="2"
+                      height="105" fill="#FFF5D1"/>
+
+                <animateTransform
+                  attributeName="transform"
+                  type="translate"
+                  values="{start} 0;{end} 0;{end} 0"
+                  keyTimes="0;0.9;1"
+                  dur="5.6s"
+                  repeatCount="indefinite"/>
+              </g>
+            </g>
+
+            <text x="25" y="209" font-size="11"
+                  font-family="monospace" fill="#B6A38A">
+              {calendar["totalContributions"]} contributions
+            </text>
+
+            <text x="{width-25}" y="209"
+                  text-anchor="end"
+                  font-size="11"
+                  font-family="monospace"
+                  fill="#FFCA48">
+              SCANNING
+              <animate attributeName="opacity"
+                values="1;0.4;1"
+                dur="2s"
+                repeatCount="indefinite"/>
+            </text>
+          </svg>
+          ''')
+
+          Path("assets/cyberpunk.svg").write_text(
+              "".join(svg), encoding="utf-8"
+          )
+          PY
+
+      - name: Save animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cyberpunk.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Cyberpunk contribution animation"
+            git push
+          fi
