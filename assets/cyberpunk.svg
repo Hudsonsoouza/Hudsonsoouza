@@ -5963,6 +5963,22 @@
 
         </rect>
         
+        <rect x="805" y="91"
+              width="12"
+              height="12"
+              rx="2"
+              fill="#62400B">
+
+          <animate
+            attributeName="fill"
+            values="#62400B;#D5972C;#62400B;#62400B"
+            keyTimes="0;0.03;0.15;1"
+            begin="4.945s"
+            dur="5.6s"
+            repeatCount="indefinite"/>
+
+        </rect>
+        
   <g clip-path="url(#gridClip)">
 
     <g>
