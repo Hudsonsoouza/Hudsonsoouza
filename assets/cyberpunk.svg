@@ -6027,6 +6027,27 @@
 
         </rect>
         
+            <text x="805" y="64"
+                  font-size="10"
+                  fill="#A49A8C"
+                  font-family="monospace">Jan</text>
+            
+        <rect x="805" y="151"
+              width="12"
+              height="12"
+              rx="2"
+              fill="#242422">
+
+          <animate
+            attributeName="fill"
+            values="#242422;#3B3223;#242422;#242422"
+            keyTimes="0;0.03;0.15;1"
+            begin="4.945s"
+            dur="5.6s"
+            repeatCount="indefinite"/>
+
+        </rect>
+        
   <g clip-path="url(#gridClip)">
 
     <g>
